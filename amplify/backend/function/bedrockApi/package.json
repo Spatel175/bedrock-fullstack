@@ -1,0 +1,9 @@
+{
+  "name": "bedrock-api",
+  "version": "1.0.0",
+  "description": "Bedrock API Lambda function",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.490.0"
+  }
+}

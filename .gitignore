@@ -1,6 +1,14 @@
 # Dependencies
 node_modules/
 client/node_modules/
+amplify/backend/function/*/node_modules/
+
+# Amplify
+.amplify/
+aws-exports.js
+awsconfiguration.json
+amplify-results.json
+amplify-teamprovider-info.json
 
 # Environment variables
 .env

@@ -1,0 +1,7 @@
+{
+  "apiName": "bedrockApi",
+  "description": "Please describe what your API does",
+  "authType": "API_KEY",
+  "apiKeyRequired": true,
+  "lambdaFunction": "bedrockApiLambdaFunction"
+}

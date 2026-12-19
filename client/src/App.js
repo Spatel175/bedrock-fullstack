@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import './App.css';
 
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001';
+
 function App() {
   const [prompt, setPrompt] = useState('');
   const [response, setResponse] = useState('');
@@ -14,7 +16,7 @@ function App() {
     setResponse('');
 
     try {
-      const res = await fetch('/api/generate', {
+      const res = await fetch(`${API_URL}/prod/generate`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -40,7 +42,7 @@ function App() {
     <div className="App">
       <header className="App-header">
         <h1>🚀 Amazon Bedrock Demo</h1>
-        <p>Fullstack app for testing Bedrock AI capabilities</p>
+        <p>Fullstack app deployed on AWS Amplify</p>
       </header>
 
       <main className="App-main">
@@ -72,7 +74,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>Built with React + Express + AWS Bedrock</p>
+        <p>Powered by AWS Amplify + Lambda + Bedrock</p>
       </footer>
     </div>
   );

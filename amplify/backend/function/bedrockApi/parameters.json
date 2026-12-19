@@ -1,0 +1,37 @@
+{
+  "FunctionSchema": {
+    "Type": "AWS::Serverless::Function",
+    "Properties": {
+      "CodeUri": "amplify/backend/function/bedrockApi",
+      "Handler": "index.handler",
+      "Runtime": "nodejs18.x",
+      "Timeout": 30,
+      "MemorySize": 512,
+      "Events": {
+        "ApiEvent": {
+          "Type": "Api",
+          "Properties": {
+            "Path": "/generate",
+            "Method": "post"
+          }
+        }
+      },
+      "Policies": [
+        {
+          "Effect": "Allow",
+          "Action": [
+            "bedrock:InvokeModel"
+          ],
+          "Resource": "*"
+        }
+      ],
+      "Environment": {
+        "Variables": {
+          "AWS_REGION": {
+            "Ref": "AWS::Region"
+          }
+        }
+      }
+    }
+  }
+}
