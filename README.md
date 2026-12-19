@@ -126,4 +126,4 @@ Generate text using Bedrock
 
 ## License
 
-MIT
+MIT# bedrock-fullstack
