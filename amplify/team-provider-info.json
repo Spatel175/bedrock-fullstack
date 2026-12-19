@@ -1,0 +1,34 @@
+{
+  "apps": [],
+  "providers": {
+    "awscloudformation": {
+      "authRoleName": null,
+      "unauthRoleName": null,
+      "authRoleArn": null,
+      "unauthRoleArn": null,
+      "region": "us-east-1",
+      "buildConfig": {
+        "buildSpec": {
+          "version": 0.1,
+          "frontend": {
+            "phases": {
+              "build": {
+                "commands": [
+                  "cd client",
+                  "npm install",
+                  "npm run build"
+                ]
+              }
+            },
+            "artifacts": {
+              "baseDirectory": "client/build"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Features": {
+    "SynteticSandbox": false
+  }
+}
